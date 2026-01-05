@@ -1,47 +1,39 @@
-INVESTO - A Unified Platform for Complete Financial Portfolio Management
+WEALTHSCOPE – Complete Financial Portfolio Management Platform
 Overview
-INVESTO is a web-based application designed to help users manage and track their financial health. Built using React, Vite, JSX, and Tailwind CSS, INVESTO provides a simple and intuitive interface to monitor net worth, record transactions, track investments, and analyze portfolio performance over time. This platform empowers users to make informed financial decisions by offering a comprehensive view of their assets, income, expenses, and investment holdings.
-Features
 
-View a summary of total assets and holdings, updated periodically.
-Record, edit, and view transactions categorized as investments, or withdrawals.
-Register and manage holdings with details like asset type, quantity, and purchase price.
-Classify assets into categories (stocks, mutual funds, bonds, cash) for better portfolio composition.
-Analyze investment performance with breakdowns by asset type, percentage changes, gains over selected time periods.
-Intuitive dashboard with clear navigation for adding holdings, viewing summaries, and analyzing performance.
+WEALTHSCOPE is a web-based application developed to assist users in effectively managing and monitoring their financial health. Built using React, Vite, JSX, and Tailwind CSS, the platform provides a clean and intuitive interface for tracking net worth, managing transactions, monitoring investments, and analyzing portfolio performance over time. By consolidating all financial information into a single dashboard, WEALTHSCOPE enables users to make well-informed financial decisions.
 
-Prerequisites
-Before setting up and running INVESTO, ensure you have the following installed on your system:
+Features:
+Displays a regularly updated summary of total assets and overall portfolio value
+Allows users to create, update, and view transactions categorized as investments or withdrawals
+Supports the management of asset holdings with details such as asset type, quantity, and purchase price
+Organizes assets into categories including stocks, mutual funds, bonds, and cash to improve portfolio visibility
+Provides investment performance analysis with asset-based breakdowns, percentage changes, and gains over selected time ranges
+Features a user-friendly dashboard with clear navigation for managing assets, reviewing summaries, and evaluating performance
 
-Node.js (v16.x or later) - Download
-npm (comes with Node.js) or yarn - Package managers for dependencies.
-Git - For version control and cloning the repository.
-A modern web browser (Chrome, Firefox, Edge) for testing the application.
+Prerequisites:
+Before installing and running WEALTHSCOPE, ensure the following are available on your system:
+Node.js (version 16.x or above)
+npm (included with Node.js) or yarn for dependency management
+Git for repository cloning and version control
+A modern web browser such as Chrome, Firefox, or Edge
 
-Installation
+Installation:
 
 Clone the repository:
-git clone https://github.com/shashikanth90/DOMinators_f/edit/main/README.MD
+git clone https://github.com/sreemanthyalla/WealthScope-Your-financial-Health-Manager/edit/main/README.MD
 cd investo
-
 
 Install dependencies:
 npm install 
 
-
 Start the development server:
 npm run dev
  
-
 Open your browser and navigate to http://localhost:5173 .
 
-
-Usage
-
-Dashboard: Access a summary of your financial health and navigate to different sections.
-Manage Holdings and assets: Buy new assets with details like type, quantity, and purchase price. You can sell or buy holdings again.
-Transaction History: Add, edit, or view transactions to track income, expenses, and investments.
-Performance Analysis: View detailed reports on asset performance, including gains, losses over required time periods.
-
-Contributing
-Contributions are welcome! Please fork the repository and submit pull requests with your changes. Ensure to follow the existing code style and include tests where applicable. 
+Usage:
+Dashboard: Get an overview of your financial status and navigate between different sections
+Holdings & Asset Management: Buy, sell, or re-purchase assets by providing details such as asset type, quantity, and purchase value
+Transaction History: Add, modify, and review transactions related to income, expenses, and investments
+Performance Analysis: View detailed insights into asset performance, including profits and losses over selected periods.
